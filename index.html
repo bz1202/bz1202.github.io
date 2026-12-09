@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Boran Zhang is an ScM student in Biostatistics at Johns Hopkins University studying robust reinforcement learning and statistical genomics.">
+  <title>Boran Zhang</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172e31;
+      --text: #334749;
+      --accent: #25635f;
+      --rule: #cddad5;
+      --serif: "STIX Two Text", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--text); font: 1.05rem/1.65 var(--sans); }
+    .wrap { width: min(54rem, calc(100% - 4rem)); margin-inline: auto; }
+    header { padding-top: clamp(2rem, 6vw, 4rem); }
+    .name-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .75rem 2rem; }
+    .name-row a, .draft { font-size: .95rem; }
+    .draft { color: #56615d; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .23em; }
+    a:hover { color: var(--ink); text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    h1, h2, h3 { margin: 0; color: var(--ink); font-family: var(--serif); font-weight: 400; }
+    h1 { font-size: clamp(2.45rem, 5vw, 3.4rem); line-height: .98; letter-spacing: -.025em; }
+    .role { margin: 1rem 0 .75rem; color: var(--accent); font-weight: 600; }
+    .bio { margin: 0; max-width: 36rem; font-size: 1.1rem; }
+    main { padding-block: clamp(2.4rem, 5vw, 4rem); }
+    section { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr); column-gap: clamp(1.8rem, 6vw, 5rem); }
+    section + section { border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 2rem; }
+    h2 { font-size: 1.65rem; line-height: 1.2; color: var(--accent); }
+    h3 { font-size: clamp(1.5rem, 2.5vw, 1.9rem); line-height: 1.2; letter-spacing: -.022em; }
+    article p { margin: .55rem 0 0; max-width: 66ch; }
+    article + article { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 1.5rem; }
+    .education { margin: 0; padding: 0; list-style: none; }
+    .education li + li { margin-top: .65rem; }
+    .education strong { color: var(--ink); font-weight: 600; }
+    @media (max-width: 660px) {
+      .wrap { width: calc(100% - 2.5rem); }
+      section { grid-template-columns: 1fr; gap: 1.25rem; }
+      h2 { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="name-row">
+      <h1>Boran Zhang</h1>
+      <a href="https://github.com/bz1202">GitHub</a>
+    </div>
+    <p class="role">ScM student in Biostatistics</p>
+    <p class="bio">My research interests include robust statistical learning, reinforcement learning theory, and statistical genomics.</p>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="research">
+      <h2 id="research">Research</h2>
+      <div>
+        <article>
+          <h3>Robust reinforcement learning</h3>
+          <p>With Dr. Laixi Shi, I study the minimax sample complexity of learning robust policies in discounted Markov decision processes with Wasserstein uncertainty sets.</p>
+          <!-- To add the draft, replace the line below with: <p><a href="./wasserstein-rl.pdf">Draft (PDF)</a></p> -->
+          <p class="draft">Manuscript in preparation</p>
+        </article>
+        <article>
+          <h3>Single-cell genomics</h3>
+          <p>With Dr. Hongkai Ji, I studied how gene expression trajectories along cell pseudotime vary with sample pseudotime.</p>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="education">
+        <li><strong>Johns Hopkins University</strong>, Bloomberg School of Public Health<br>ScM in Biostatistics, expected 2027</li>
+        <li><strong>Peking University</strong>, Guanghua School of Management<br>Bachelor of Economics, 2025</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
